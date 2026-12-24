@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Language Master: английский по карточкам</title>
+<meta name="description" content="Приложение для изучения английских слов: карточки с повторениями, игры и чтение книг.">
+<meta name="theme-color" content="#16308f">
+<link rel="alternate" hreflang="ru" href="https://languagemaster-eng.github.io/">
+<link rel="alternate" hreflang="en" href="https://languagemaster-eng.github.io/en/">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/manrope_700.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="scene.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#words">К содержанию</a>
+<div class="sky" aria-hidden="true"><canvas id="sky"></canvas></div>
+<header class="top">
+<nav class="bar" aria-label="Разделы">
+  <a href="#words">Слова</a><a href="#games">Игры</a>
+  <a class="logo" href="#hero" aria-label="Language Master, в начало"><svg viewBox="22 22 64 64" aria-hidden="true"><path fill="#fff" d="M54 84C47 78 36 76.500 26 78.500V69c10-2 21-.5 28 5.500 7-6 18-7.500 28-5.500v9.500C72 76.500 61 78 54 84zM46.600 71l2.600-26h9.600l2.600 26c-2.900.6-5.400 1.800-7.400 3.500-2-1.700-4.500-2.900-7.400-3.500z"/><path fill="#ff5c7a" d="M47.500 62l.8-8h11.400l.8 8zM46.800 33.500l7.200-8 7.200 8z"/><path fill="#ffe27a" d="M49.500 33.500h9v9h-9z"/></svg></a>
+  <a href="#reading">Чтение</a><a href="support.html">Помощь</a>
+</nav>
+<a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a>
+</header>
+
+<main>
+<section class="hero" id="hero"><div>
+  <h1>Language <b>Master</b></h1>
+  <p>Английские слова, которые остаются в памяти. Карточки, игры и книги в одном приложении.</p>
+  <a class="button" href="#words">Посмотреть приложение</a>
+</div></section>
+
+<section class="part say">
+  <div><h2>Слово вернётся, когда вы начнёте его забывать</h2>
+  <p>Помните слово, и пауза до следующей встречи растёт. Забыли, и карточка придёт снова уже скоро. Вам остаётся открыть приложение.</p></div>
+</section>
+
+<section class="part two" id="words">
+  <div>
+    <h2>Несколько новых слов в день</h2>
+    <p>Выберите темы и свой темп. Приложение само соберёт сегодняшнее занятие.</p>
+    <ul class="facts">
+      <li><h3>Больше 20 000 слов</h3><p>От ста самых частых до уровня C, с транскрипцией, озвучкой и примерами.</p></li>
+      <li><h3>Фотография на карточке</h3><p>Картинка помогает запомнить слово без перевода.</p></li>
+      <li><h3>Свои слова</h3><p>Добавляйте их по одному или списком.</p></li>
+    </ul>
+  </div>
+  <div class="shots pair">
+    <figure class="phone" style="--turn:14"><img src="img/home.webp" width="560" height="1152" alt="Главный экран: занятие на сегодня, повторение и ритм занятий" loading="lazy"></figure>
+    <figure class="phone" style="--turn:-12"><img src="img/learn.webp" width="560" height="1152" alt="Карточка слова to discourage: фотография, перевод и примеры" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="part" id="games">
+  <h2>Повторять можно играя</h2>
+  <p>В играх встречаются слова, которые вы уже учите. Есть и тренировки: заучивание, тест, письмо и диктант.</p>
+  <div class="shots fan" tabindex="0" role="group" aria-label="Снимки игр">
+    <figure class="phone" style="--turn:20"><img src="img/asteroids.webp" width="560" height="1152" alt="Игра: астероиды с английскими словами летят к кораблю" loading="lazy"><figcaption>Астероиды</figcaption></figure>
+    <figure class="phone" style="--turn:0"><img src="img/gems.webp" width="560" height="1152" alt="Игра: поле с цветными кристаллами" loading="lazy"><figcaption>Три в ряд</figcaption></figure>
+    <figure class="phone" style="--turn:-20"><img src="img/pairs.webp" width="560" height="1152" alt="Игра: соединить английские слова с переводом на время" loading="lazy"><figcaption>Пары на время</figcaption></figure>
+  </div>
+</section>
+
+<section class="part two back" id="reading">
+  <div>
+    <h2>Читайте книги, а не списки слов</h2>
+    <p>Истории для начинающих и классика в оригинале, от&nbsp;A1 до&nbsp;C2.</p>
+    <ul class="facts">
+      <li><h3>Перевод по нажатию</h3><p>Нажмите на слово в книге и сразу добавьте его в карточки.</p></li>
+      <li><h3>Ваши книги</h3><p>Загрузите FB2 или PDF, вставьте текст или сфотографируйте страницу.</p></li>
+      <li><h3>Цель на день</h3><p>Выберите, сколько минут читать, и следите за серией.</p></li>
+    </ul>
+  </div>
+  <div class="shots pair">
+    <figure class="phone" style="--turn:12"><img src="img/reading.webp" width="560" height="1152" alt="Раздел чтения: сколько минут прочитано сегодня и открытая книга" loading="lazy"></figure>
+    <figure class="phone" style="--turn:-14"><img src="img/books.webp" width="560" height="1152" alt="Книги по уровням и кнопки для добавления своего текста" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="part say">
+  <div><h2>Ваш прогресс остаётся у вас</h2>
+  <p>Слова, книги и статистика хранятся на телефоне. В приложении нет рекламы, а начать можно без аккаунта. Подробнее в <a href="privacy.html">политике конфиденциальности</a>.</p></div>
+</section>
+
+</main>
+
+<footer class="end" id="end"><div>
+  <h2>Приложение готовится к выходу</h2>
+  <p>Есть вопрос или идея? Напишите нам.</p>
+  <a class="button" href="mailto:languagemaster.help@gmail.com">languagemaster.help@gmail.com</a>
+  <div class="links"><nav aria-label="Документы"><a href="support.html">Поддержка</a><a href="privacy.html">Политика конфиденциальности</a><a href="terms.html">Условия использования</a><a href="deletion.html">Удаление аккаунта и данных</a></nav><p>© 2026 Парамонов Олег Юрьевич. Фото на карточке: «STOP sign», Bidgee, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, обрезано.</p></div>
+</div></footer>
+<script>
+// phones turn with the scroll
+{
+  const phones = [...document.querySelectorAll('.phone')];
+  const title = document.querySelector('.hero>div');
+  const turn = () => { title.style.opacity = Math.max(0, 1 - scrollY / innerHeight / .55); title.inert = scrollY > innerHeight * .55; phones.forEach(p => {
+    const b = p.parentElement.getBoundingClientRect();
+    p.style.setProperty('--t', Math.max(-1, Math.min(1, (b.top + b.height / 2 - innerHeight / 2) / innerHeight)).toFixed(3));
+  }); };
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { addEventListener('scroll', turn, { passive: true }); addEventListener('resize', turn); turn(); }
+}
+</script>
+</body>
+</html>
