@@ -34,6 +34,13 @@ a{color:inherit;text-underline-offset:.2em}
 .hero p{max-width:31ch;margin-top:1.4rem;font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.45;text-shadow:0 1px 18px rgb(7 20 64/.75)}
 .button{display:inline-flex;align-items:center;min-height:52px;margin-top:1.6rem;padding:0 1.8rem;font-weight:700;color:var(--navy);text-decoration:none;background:#fff;border-radius:99px;transition:background .2s}
 
+.get{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .7rem}
+.hero .get{max-width:none;margin-top:0;text-shadow:none}
+.quiet{color:#fff;background:rgb(7 20 64/.55);box-shadow:inset 0 0 0 1px rgb(255 255 255/.5)}
+@media(hover:hover){.quiet:hover{color:var(--navy)}}
+.end>div>.get{margin-top:0}
+.end>div>.note{font-size:1rem}
+
 /* the night */
 main{overflow-x:clip}
 .part{position:relative;display:grid;align-items:center;width:min(74rem,100% - 2.5rem);margin:0 auto;padding:clamp(5rem,13vh,9rem) 0}
